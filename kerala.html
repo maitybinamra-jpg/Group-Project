@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINGS OF KERALA</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body {
+  background: #A1887F;
+  font-family: 'Georgia', serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #A1887F, #A1887F);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.kings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.king-box {
+  background: #fff3e0;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.king-box:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.king-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.king-box button {
+  background: #A1887F;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.king-box button:hover {
+  background: #B49D91;
+}
+
+footer {
+  background: rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  color: #fff;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>KINGS OF KERALA</h1>
+  <p>Click on any king to explore their story and achievements</p>
+  <a href="map.html" style="position:absolute; top:20px; right:20px; background:#fff; color:#A1887F; padding:8px 16px; border-radius:5px; font-weight:bold; text-decoration:none;">Home</a>
+</header>
+
+<div class="kings-grid">
+  <div class="king-box" onclick="goTo('marthandavarma')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Marthandavarma_Maharaja.jpg" alt="Marthanda Varma">
+    <button>Marthanda Varma</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('dharmarajakarthikathirunal')">
+    <img src="https://media.assettype.com/dharmadispatch/2023-11/687fbb6f-8d2b-463f-ad88-569284486a73/Dharma_Raja_old_painting.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true" alt="Dharma Raja Karthika Thirunal">
+    <button>Dharma Raja Karthika Thirunal</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('ravivarma')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Ravivarma1b.jpg" alt="Ravi Varma Raja of Cochin">
+    <button>Ravi Varma Raja</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('sakthanthampuran')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Sakthan_thamburan.jpg" alt="Sakthan Thampuran">
+    <button>Sakthan Thampuran</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('ayilyamthirunal')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Madhava_Rao.jpg/250px-Madhava_Rao.jpg" alt="Ayilyam Thirunal">
+    <button>Ayilyam Thirunal</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('swathithirunal')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Swathi_Thirunal_of_Travancore.jpg">
+    <button>Swathi Thirunal Rama Varma</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('ramarajaquilion')">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLIHGQM2NTSpNZmUwhDyhhSV2pTnLpsAr-w&s" alt="Rama Raja of Quilon">
+    <button>Rama Raja of Quilon</button>
+  </div>
+</div>
+
+<footer>
+  © 2026 Indian Kings Project. All rights reserved.
+</footer>
+
+<script>
+function goTo(king) {
+  window.location.href = king + '.html';
+}
+</script>
+
+</body>
+</html>

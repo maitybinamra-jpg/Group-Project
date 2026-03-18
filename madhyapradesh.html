@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINGS OF MADHYA PRADESH</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body {
+  background: #FFB74D;
+  font-family: 'Georgia', serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #FFB74D, #FFB74D);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.kings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.king-box {
+  background: #fff3e0;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.king-box:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.king-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.king-box button {
+  background: #FFB74D;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.king-box button:hover {
+  background: #FFC671;
+}
+
+footer {
+  background: rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  color: #fff;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>KINGS OF MADHYA PRADESH</h1>
+  <p>Click on any king to explore their story and achievements</p>
+  <a href="map.html" style="position:absolute; top:20px; right:20px; background:#fff; color:#FFB74D; padding:8px 16px; border-radius:5px; font-weight:bold; text-decoration:none;">Home</a>
+</header>
+
+<div class="kings-grid">
+  <div class="king-box" onclick="goTo('rajabhoj')">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlYJwMlcPR5rt-6axRYltYnoivg3EQnvl_mg&s" alt="Raja Bhoj">
+    <button>Raja Bhoj</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('yashovarman')">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZh3XyRngLonH6a-PfYHkZ2nv92JYl2y0rxA&s" alt="Yashovarman">
+    <button>Yashovarman</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('gajpati')">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVL3JnHCKL3O7nI0Ck5Icn81cI94fRTo3BHw&s" alt="Gajpati">
+    <button>Gajpati</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('ranidurgavati')">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFsNBUZs-N5T1fBa7OjL5OTho-vbGYAc1LlA&s" alt="Rani Durgavati">
+    <button>Rani Durgavati</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('kirttiraja')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Maharaja_Sir_Sri_Krishnaraja_Wodiyar_1906_by_1906_K_Keshavayya.jpg/960px-Maharaja_Sir_Sri_Krishnaraja_Wodiyar_1906_by_1906_K_Keshavayya.jpg" alt="Kirttiraja">
+    <button>Kirttiraja</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('jayasimha')">
+    <img src="https://pbs.twimg.com/media/Fg1lM3CWQAUfbZx.jpg" alt="Jayasimha">
+    <button>Jayasimha</button>
+  </div>
+
+  <div class="king-box" onclick="goTo('madanavarman')">
+    <img src="https://pbs.twimg.com/media/Fg1lM3CWQAUfbZx.jpg" alt="Madanavarman">
+    <button>Madanavarman</button>
+  </div>
+</div>
+
+<footer>
+  © 2026 Indian Kings Project. All rights reserved.
+</footer>
+
+<script>
+function goTo(king) {
+  window.location.href = king + '.html';
+}
+</script>
+
+</body>
+</html>
